@@ -23,6 +23,7 @@
 }
 .about-us-s1-content-left .about-us-s1-nav {
   width: fit-content;
+  background-color: #fafafa;
 }
 .about-us-s1-content-right {
   flex: 0.7;

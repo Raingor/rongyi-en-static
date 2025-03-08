@@ -411,7 +411,16 @@ if (window.innerWidth < 768) {
     spaceBetween: 20 // 幻灯片之间的间隔
   });
 }
-
+new Swiper('.swiper-index-0', {
+  // autoplay: true ,//可选选项，自动滑动
+  loop: true, // 开启循环播放
+  slidesPerView: 1,
+  spaceBetween: 20, // 幻灯片之间的间隔
+  pagination: {
+    el: '.index-s1 .swiper-pagination',
+    clickable: true // 分页器可点击
+  }
+});
 // index 荣誉资质 end
 
 // about-us页面轮播
@@ -555,11 +564,13 @@ setTimeout(() => {
 // 空白处点击关闭弹窗
 
 window.addEventListener('load', function () {
-  document.querySelector('.popupBox').addEventListener('click', function (e) {
-    if (e.target === this) {
-      this.classList.remove('on');
-    }
-  });
+  if (document.querySelector('.popupBox')) {
+    document.querySelector('.popupBox').addEventListener('click', function (e) {
+      if (e.target === this) {
+        this.classList.remove('on');
+      }
+    });
+  }
 });
 // 空白处点击关闭弹窗-end
 
@@ -622,4 +633,9 @@ if (form_items.length) {
       }
     });
   });
+}
+//seek
+function closeSeek() {
+  const seek = document.querySelector('.seek-box');
+  seek.style.display = 'none';
 }

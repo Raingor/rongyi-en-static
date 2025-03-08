@@ -225,9 +225,8 @@ header {
   line-height: 1;
   cursor: pointer;
 }
-.header-right-phone-btn .contact{
+.header-right-phone-btn .contact {
   cursor: pointer;
-
 }
 @media (max-width: 768px) {
   .header-right-phone-btn {
@@ -309,6 +308,7 @@ header {
   .header-center-content-icon {
     position: relative;
     z-index: 2;
+    width: 18px;
   }
   .header-center-content-status {
     position: fixed;
@@ -409,7 +409,7 @@ header {
 .footer {
   padding-top: 1rem;
   background-color: #222;
-  background-image: url(../images/common/footer-bg.png);
+
   background-size: 3.51rem 3.54rem;
   background-repeat: no-repeat;
   background-position: right bottom;
@@ -466,7 +466,7 @@ header {
 .footer-title::before {
   width: 55px;
   height: 52px;
-  background: url(../images/arrow4.png) no-repeat center center;
+
   background-size: 100% 100%;
   content: '';
   position: absolute;
@@ -477,7 +477,7 @@ header {
 .footer-title:hover::before {
   width: 55px;
   height: 52px;
-  background: url(https://api-zhangshi-en.ctmon.com./static/images/arrow4.png) no-repeat center center;
+  /* background: url(https://api-zhangshi-en.ctmon.com./static/images/arrow4.png) no-repeat center center; */
   background-size: 100% 100%;
   content: '';
   position: absolute;
@@ -509,7 +509,6 @@ header {
   display: flex;
   align-items: center;
   justify-content: center;
- 
 }
 .footer-right-item-img img {
   cursor: pointer;
@@ -617,6 +616,9 @@ header {
   color: #666;
   margin-left: 15px;
 }
+.footer-bottom-content .footer-bottom-text:hover {
+  color: #fff;
+}
 .footer-bottom-text:hover {
   color: #222;
 }
@@ -655,7 +657,7 @@ header {
   .index-s7 {
     padding-bottom: 1.3rem;
   }
-  .index-s7 .swiper-pagination{
+  .index-s7 .swiper-pagination {
     padding-bottom: 0.2rem;
   }
 }
@@ -758,10 +760,10 @@ header {
   background-color: #ffdf00;
   color: #222;
 }
-.liBox .button{
+.liBox .button {
   cursor: pointer;
 }
-.liBox .span{
+.liBox .span {
   cursor: pointer;
 }
 .popupBox .formBox .more span {
@@ -1059,3 +1061,69 @@ header {
   }
 }
 /* 询盘弹窗 */
+
+/* 客服挂件 */
+@media screen and (min-width: 768px) {
+  .seek-box {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    z-index: 66;
+  }
+}
+.seek {
+  padding: 0.28rem 0.16rem;
+  background-color: #fff;
+  box-shadow: -8px -6px 17px 1px rgba(201, 190, 190, 0.31);
+  border-radius: max(0.1rem, 10px);
+  width: max(2.42rem, 140px);
+}
+
+.seek-close {
+  border: 2px solid var(--theme-color);
+  background-color: #fff;
+  color: var(--theme-color);
+  border-radius: 50%;
+  width: max(0.26rem, 16px);
+  height: max(0.26rem, 16px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  padding-bottom: 4px;
+  position: absolute;
+  right: 0.1rem;
+  top: 0.1rem;
+  cursor: pointer;
+}
+.seek-img {
+  width: 1.1rem;
+  margin: auto;
+}
+.seek-desc {
+  font-family: var(--font-bold);
+  color: #222;
+  margin: 0.2rem 0;
+  text-align: center;
+}
+.seek-btn {
+  background-color: #f2f2f2;
+  color: #222;
+  border-radius: max(0.24rem, 24px);
+  font-size: var(--font-size-18);
+  padding: 0.16rem 0.31rem;
+  display: block;
+  margin: auto;
+  width: fit-content;
+}
+.seek-btn:hover {
+  background-color: var(--theme-color);
+}
+/* .swiper-s1-0{
+  position: relative;
+} */
+.swiper-index-1-v {
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+/* 客服挂件 end */

@@ -66,6 +66,8 @@
   }
 } */
 .new-s2-content-item-img img {
+  width: 445px;
+    height: 232px;
   max-height: 5.31rem;
   object-fit: cover;
   cursor: pointer;

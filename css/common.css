@@ -320,7 +320,7 @@ html {
 .product-s1-content-nav {
   display: flex;
   border-radius: max(0.2rem, 20px);
-  background-color: #fafafa;
+  background-color: #fff;
   padding: 0.13rem 0.22rem;
   /* width: fit-content; */
   align-items: center;
@@ -358,7 +358,7 @@ html {
   font-family: var(--font-bold);
   color: #222;
   padding-bottom: 0.16rem;
-  padding-top: 0.35rem;
+  padding-top: 0.15rem;
 }
 
 .index-s7-title-text-two {
@@ -398,12 +398,16 @@ html {
   justify-content: center;
 }
 .product-s1-page {
-  margin-top: 0.6rem;
-  padding-bottom: 0.5rem;
+  margin-top: 0.8rem;
+  padding-bottom: 0.6rem;
   display: flex;
   gap: max(0.1rem, 10px);
 }
-
+@media (max-width: 768px) {
+  .product-s1-page {
+    padding-bottom: 0.6rem;
+  }
+}
 .product-s1-page-item {
   background-color: #fff;
   color: #222;
@@ -658,7 +662,7 @@ html {
   content: '';
   width: max(0.16rem, min(13px));
   height: max(0.16rem, min(13px));
-  background-image: url(../images/end/jian.png);
+  /* background-image: url(../images/end/jian.png); */
   background-size: cover;
   background-repeat: no-repeat;
   position: relative;
@@ -803,8 +807,8 @@ html {
 .product-roll {
   width: 100vw;
   overflow: hidden;
-  padding-bottom: 0.5rem;
-  background-color: #fafafa;
+  /* padding-bottom: 0.5rem; */
+  background-color: #fff;
 }
 
 .product-roll {
@@ -861,14 +865,16 @@ html {
     padding-bottom: 1rem;
   }
 }
+
+.index-s7 .swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #ffcb2f;
+}
+
 .eve .swiper-pagination .swiper-pagination-bullet {
   width: 30px;
   height: 5px;
   border-radius: 20px;
   transition: all 1s;
-}
-.index-s7 .swiper-pagination .swiper-pagination-bullet-active {
-  background-color: #ffcb2f;
 }
 .eve .swiper-pagination .swiper-pagination-bullet-active {
   width: 60px;

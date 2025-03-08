@@ -6,10 +6,12 @@
 /* index-s1-start */
 .index-s1 {
   position: relative;
+  padding-bottom: 0.5rem;
 }
 .index-s1-bg img {
   min-height: 500px;
   object-fit: cover;
+  cursor: grab;
 }
 .index-s1-content {
   display: flex;
@@ -19,6 +21,10 @@
   position: absolute;
   top: 20%;
   left: 10%;
+  cursor: grab;
+}
+.index-s1-title-one{
+  cursor: grab;
 }
 .index-s1-title-one-bgc1 {
   position: relative;
@@ -36,6 +42,15 @@
 }
 .index-s1-title-one0-bgc img {
   width: 100%;
+}
+.index-s1-content-left{
+  cursor: grab;
+}
+.index-s1-content-right{
+  cursor: grab;
+}
+.index-s1-content-left-title{
+  cursor: grab;
 }
 .index-s1-content-left-title .index-s1-title-one0 {
   margin-top: 0;
@@ -58,7 +73,8 @@
   font-family: var(--font-medium);
   line-height: 1.5;
   color: #fff;
-  margin-top: 0.34rem;
+  padding-top: 0.34rem;
+  cursor: grab;
 }
 .index-s1-title-three {
   position: relative;
@@ -66,8 +82,9 @@
   font-family: var(--font-medium);
   line-height: 1.1;
   color: #ffdf00;
-  margin-top: 0.34rem;
+  padding-top: 0.34rem;
   margin-left: 0.12rem;
+  cursor: grab;
 }
 .index-s1-title-three-bgc1 {
   display: flex;
@@ -116,6 +133,7 @@
   -webkit-text-fill-color: #222; /* 覆盖默认的填充颜色 */
    -webkit-opacity: 1; /* 确保颜色不会被淡化 */
    opacity: 1; /* 确保颜色不会被淡化 */
+   cursor:pointer;
 }
 @media (max-width: 768px) {
   .index-s1-content {
@@ -137,6 +155,21 @@
   background-color: #ffcb2f;
 }
 .index-s2 .swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #ffcb2f;
+}
+/* .index-s1 .swiper-pagination .swiper-pagination-bullet-active {
+  background-color: #ffcb2f;
+} */
+.index-s1 .swiper-pagination .swiper-pagination-bullet {
+  width: 30px;
+  height: 5px;
+  border-radius: 20px;
+  transition: all 1s;
+}
+.index-s1 .swiper-pagination .swiper-pagination-bullet-active {
+  width: 60px;
+  height: 5px;
+  border: none;
   background-color: #ffcb2f;
 }
 .index-s2-title {
@@ -1248,7 +1281,7 @@ cursor: grab;
 .index-s10-content-right-one {
   display: flex;
   justify-content: space-between;
-  padding-bottom: 0.26rem;
+  padding: 0.26rem 0;
   border-bottom: 2px solid #66666636;
   cursor: pointer;
 }
@@ -1354,7 +1387,9 @@ cursor: grab;
 .index-s11 {
   background-color: #fafafa;
 }
-
+.index-s1-content-right-img img {
+  cursor: grab;
+}
 @media (max-width: 1852px) {
   .index-s1-content {
     top: 26%;
