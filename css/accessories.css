@@ -95,6 +95,9 @@
   padding: 0.15rem 0 0 0;
   display: none;
 }
+.product-s1-content-tag-item-text .active {
+  color: var(--theme-color);
+}
 .product-s1-content-tag-item-text a {
   line-height: 1.5;
   color: #666;
@@ -154,6 +157,12 @@
   font-size: var(--font-size-18);
   margin-bottom: 0.36rem;
 }
+.product-s1-right-top-desc p {
+  color: #fff;
+  font-size: var(--font-size-18);
+  margin-bottom: 0.36rem;
+}
+
 .product-s1-right-top-link {
   color: #222;
 }

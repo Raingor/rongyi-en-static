@@ -1,0 +1,85 @@
+$(".submitBtn").click(function () {
+
+    let params = {};
+    let inputs = $("#bottom_form input");
+    for (let i = 0; i < inputs.length; i++) {
+        let input = inputs[i];
+        if (input.hasAttribute('required') && $(input).val() === "") {
+            console.log(1111111111,$(input).val())
+            alert('This input field is required, please fill in the content!');
+            return false;
+        }
+
+        params['area_code'] = $('#bottom_form .footer-form-phone-select').text();
+        params[$(input).attr('name')] = $(input).val();
+    }
+    params['msg_content'] = $('#bottom_form textarea[name="msg_content"]').val();
+    params['url'] = window.location.href
+    $.post('/index/page/feedback',
+        params, function (res) {
+
+            for (let i = 0; i < inputs.length; i++) {
+                let input = inputs[i];
+                $(input).val('');
+            }
+            $('.popupBox').hide();
+        })
+    alert("Your information has been submitted!");
+});
+
+$(".submitBtn1").click(function () {
+
+    let params = {};
+    let inputs = $("#bottom_form1 input");
+    for (let i = 0; i < inputs.length; i++) {
+        let input = inputs[i];
+        if (input.hasAttribute('required') && $(input).val() === "") {
+            console.log(1111111111,$(input).val())
+            alert('This input field is required, please fill in the content!');
+            return false;
+        }
+
+        params['area_code'] = $('#bottom_form1 .footer-form-phone-select').text();
+        params[$(input).attr('name')] = $(input).val();
+    }
+    params['msg_content'] = $('#bottom_form1 textarea[name="msg_content"]').val();
+    params['url'] = window.location.href
+    $.post('/index/page/feedback',
+        params, function (res) {
+
+            for (let i = 0; i < inputs.length; i++) {
+                let input = inputs[i];
+                $(input).val('');
+            }
+            $('.popupBox').hide();
+        })
+    alert("Your information has been submitted!");
+});
+
+$(".submitBtn2").click(function () {
+
+    let params = {};
+    let inputs = $("#bottom_form2 input");
+    for (let i = 0; i < inputs.length; i++) {
+        let input = inputs[i];
+        if (input.hasAttribute('required') && $(input).val() === "") {
+            alert('This input field is required, please fill in the content!');
+            return false;
+        }
+
+        params['area_code'] = $('#bottom_form2 .footer-form-phone-select').text();
+        params[$(input).attr('name')] = $(input).val();
+    }
+    params['msg_content'] = $('#bottom_form2 textarea[name="msg_content"]').val();
+    params['url'] = window.location.href
+    $.post('/index/page/feedback',
+        params, function (res) {
+
+            for (let i = 0; i < inputs.length; i++) {
+                let input = inputs[i];
+                $(input).val('');
+            }
+            $('.popupBox').hide();
+        })
+    alert("Your information has been submitted!");
+});

@@ -86,7 +86,7 @@ header {
   padding: 0rem 0.5rem;
   cursor: pointer;
 }
-.header-center .nav li.on a {
+.header-center .nav .on {
   color: #ffdf00;
 }
 .header-center-content {
@@ -562,7 +562,7 @@ header {
   margin-bottom: 0.1rem;
 }
 .footer-center-ul .footer-center-ul-title {
-  margin-bottom: 0.48rem;
+  margin-bottom: 0.3rem;
   color: #222;
   font-family: var(--font-bold);
   font-size: var(--font-size-18);

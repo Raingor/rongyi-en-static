@@ -262,7 +262,7 @@ if (document.querySelectorAll('.product-s1-content-tag-item').length) {
   document.querySelectorAll('.product-s1-content-tag-item').forEach((item, index) => {
     item.addEventListener('click', function () {
       if (item.classList.contains('active')) {
-        item.classList.remove('active');
+        // item.classList.remove('active');
         return;
       }
       document.querySelectorAll('.product-s1-content-tag-item').forEach((item2, index2) => {

@@ -60,6 +60,7 @@ background-color: #fafafa;
   margin-left: 0.27rem;
   flex: 1;
   cursor: pointer;
+  padding: 0.3rem 0;
 }
 .product-s1-right-list-item-text-btn {
   font-size: var(--font-size-18);

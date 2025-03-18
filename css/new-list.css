@@ -64,7 +64,7 @@
     display: flex;
 }
 .new-list-s1-content-left{
-    flex: 1;
+    flex: 4;
 }
 .new-list-s1-content-left-text5{
     display: flex;
@@ -91,6 +91,7 @@
 }
 .new-list-s1-content-right{
     margin-left: 0.5rem;
+    flex: 1;
 }
 .new-list-s1-content-right-text{
     background-color: #fff;
