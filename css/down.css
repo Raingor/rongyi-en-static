@@ -55,6 +55,7 @@
   background-color: var(--theme-color);
   cursor: pointer;
   border: none;
+  height: 100%;
 }
 .down-s1-serch-btn img {
   cursor: pointer;
@@ -106,8 +107,9 @@
   font-size: var(--font-size-18);
   color: #333;
   margin-bottom: 0.22rem;
-  margin-right: 2.4rem;
+  /* margin-right: 2.4rem; */
   cursor: pointer;
+  align-self: self-start;
 }
 @media screen and (max-width: 768px) {
   .down-s2-item-file-name {

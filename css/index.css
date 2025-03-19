@@ -537,7 +537,7 @@
   height: 50px;
 }
 .yxxc1 .des {
-  padding: 0 5% 2% 5%;
+  padding: 0 5%;
   flex: 1;
 }
 .yxxc1 .fd {
@@ -634,7 +634,7 @@
   border: 1px solid rgb(230 0 67);
 }
 .index-s3-content-text-four {
-  margin-bottom: 0.1rem;
+  /*margin-bottom: 0.1rem;*/
 }
 .index-s3-content-text-four-one {
   display: flex;
