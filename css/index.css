@@ -443,6 +443,17 @@
   color: #222;
   /*padding: 0.03rem 0.2rem;*/
 }
+
+.get-more-services {
+  padding: 0.03rem 0.2rem;
+  background-color: #ffd700;
+  border-radius: 1rem;
+  white-space: nowrap;
+  cursor: pointer;
+  color: #222;
+  /*padding: 0.03rem 0.2rem;*/
+}
+
 .uh:hover {
   background-color: #ffd700;
 }
