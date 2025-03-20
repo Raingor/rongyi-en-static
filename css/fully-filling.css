@@ -21,6 +21,10 @@ background-color: #fafafa;
   gap: 0.04rem;
   background-color: #fff;
   cursor: pointer;
+  margin-bottom: 0.1rem;
+  border-right: 0.3rem;
+  overflow: hidden;
+  border-radius: 0.3rem;
 }
 .product-s1-right-list-item-text-one {
   font-size: var(--font-size-24);
@@ -43,7 +47,13 @@ background-color: #fafafa;
 }
 
 .product-s1-right-list-item-img{
-    flex: 1;
+    /*flex: 1;*/
+  height: 4rem;
+  width: 4rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 .product-s1-right-list-item-img img{
   cursor: pointer;
@@ -57,10 +67,10 @@ background-color: #fafafa;
   }
 }
 .product-s1-right-list-item-text {
-  margin-left: 0.27rem;
+  margin-left: 0.5rem;
   flex: 1;
   cursor: pointer;
-  padding: 0.3rem 0;
+  /*padding: 0.3rem 0;*/
 }
 .product-s1-right-list-item-text-btn {
   font-size: var(--font-size-18);

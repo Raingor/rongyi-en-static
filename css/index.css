@@ -644,15 +644,17 @@
 .index-s3-content-text-four-one-text {
   font-family: var(--font-bold);
   font-size: var(--font-size-18);
-  margin-right: 0.2rem;
+  margin-right: 0.1rem;
   cursor: pointer;
+  display: flex;
+  align-items: center;
 }
 .index-s3-content-text-four-one-image img{
   cursor: pointer;
 }
 .index-s3-content-text-four-one-image img {
-  width: 25px;
-  height: 25px;
+  width: 0.4rem;
+  height:   0.4rem;
 }
 @media (max-width: 768px) {
   .yxxc1 .fd {

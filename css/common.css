@@ -1180,4 +1180,8 @@ select:focus {
   font-size: 16px !important;
 }
 
+.cursor{
+  cursor:pointer;
+}
+
 /* 苹果手机表单问题-end */
