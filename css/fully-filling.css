@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /* Fully-Filling 产品start */
 .product-s1-right-list {
   padding-top: max(7.3rem, 400px);
@@ -92,3 +93,109 @@ background-color: #fafafa;
 /* Fully-Filling 产品end */
 
 
+=======
+/* Fully-Filling 产品start */
+.product-s1-right-list {
+  padding-top: max(7.3rem, 400px);
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: max(0.12rem, 12px);
+}
+@media screen and (max-width: 768px) {
+    .product-s1-right-list {
+        padding-top: 0;
+        }
+        .product-s1{
+background-color: #fafafa;
+        }
+}
+.product-s1-right-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.04rem;
+  background-color: #fff;
+  cursor: pointer;
+  margin-bottom: 0.1rem;
+  border-right: 0.3rem;
+  overflow: hidden;
+  border-radius: 0.3rem;
+}
+.product-s1-right-list-item-text-one {
+  font-size: var(--font-size-24);
+  font-family: var(--font-medium);
+  color: #222;
+  margin-bottom: 0.16rem;
+  cursor: pointer;
+
+}
+@media screen and (min-width: 768px) {
+  .product-s1-right-list-item-text-two p {
+    font-size: var(--font-size-18);
+    font-family: var(--font-regular);
+    color: #222;
+    line-height: 1.2;
+    padding-bottom: 0.1rem;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+}
+
+.product-s1-right-list-item-img{
+    /*flex: 1;*/
+  height: 4rem;
+  width: 4rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.product-s1-right-list-item-img img{
+  cursor: pointer;
+}
+@media screen and (max-width: 768px) {
+  .product-s1-right-list-item-text-two {
+      font-size: 12px;
+  }
+  .product-s1-right-list-item-img img{
+    padding: 0.4rem 0;
+  }
+}
+.product-s1-right-list-item-text {
+  margin-left: 0.5rem;
+  flex: 1;
+  cursor: pointer;
+  /*padding: 0.3rem 0;*/
+}
+.product-s1-right-list-item-text-btn {
+  font-size: var(--font-size-18);
+    font-family: var(--font-medium);
+    color: #222;
+    line-height: 1.2;
+    background-color: #fff;
+    border-radius: 38px;
+    padding: 0.15rem 0.28rem;
+    width: fit-content;
+    margin-top: 0.16rem;
+    border: solid 1px #22222238;
+}
+@media screen and (max-width: 768px) {
+  .product-s1-right-list-item-text-btn{
+    background-color: #f2f2f2;
+  }
+  .product-s1-right-list-item-text {
+    margin: 0;
+    padding: 0.4rem;
+  }
+  .product-s1-right-list-item-text-two{
+    white-space: normal;
+  }
+}
+.product-s1-right-list-item-text-btn:hover {
+  background-color: #ffe300;
+}
+/* Fully-Filling 产品end */
+
+
+>>>>>>> c6b3db1f76ce50dfc3b9960eb751b52536eecdb8
