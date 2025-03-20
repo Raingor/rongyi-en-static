@@ -262,7 +262,7 @@ if (document.querySelectorAll('.product-s1-content-tag-item').length) {
   document.querySelectorAll('.product-s1-content-tag-item').forEach((item, index) => {
     item.addEventListener('click', function () {
       if (item.classList.contains('active')) {
-        // item.classList.remove('active');
+        item.classList.remove('active');
         return;
       }
       document.querySelectorAll('.product-s1-content-tag-item').forEach((item2, index2) => {
@@ -415,7 +415,7 @@ new Swiper('.swiper-index-0', {
   // autoplay: true ,//可选选项，自动滑动
   loop: true, // 开启循环播放
   slidesPerView: 1,
-  spaceBetween: 20, // 幻灯片之间的间隔
+  spaceBetween: 20,// 幻灯片之间的间隔
   pagination: {
     el: '.index-s1 .swiper-pagination',
     clickable: true // 分页器可点击
@@ -564,13 +564,11 @@ setTimeout(() => {
 // 空白处点击关闭弹窗
 
 window.addEventListener('load', function () {
-  if (document.querySelector('.popupBox')) {
-    document.querySelector('.popupBox').addEventListener('click', function (e) {
-      if (e.target === this) {
-        this.classList.remove('on');
-      }
-    });
-  }
+  document.querySelector('.popupBox').addEventListener('click', function (e) {
+    if (e.target === this) {
+      this.classList.remove('on');
+    }
+  });
 });
 // 空白处点击关闭弹窗-end
 
