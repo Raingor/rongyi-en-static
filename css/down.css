@@ -55,6 +55,7 @@
   background-color: var(--theme-color);
   cursor: pointer;
   border: none;
+  height: 100%;
 }
 .down-s1-serch-btn img {
   cursor: pointer;
