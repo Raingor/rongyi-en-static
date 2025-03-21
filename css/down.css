@@ -148,6 +148,9 @@
 .down-s2-item:hover .down-s2-item-file-msg {
   border-color: var(--theme-color);
 }
+.down-s2-item:hover .down-s2-item-file-msg-left {
+  color: var(--theme-color);
+}
 
 .down-s2-page {
   display: flex;
