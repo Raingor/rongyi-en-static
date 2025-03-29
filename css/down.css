@@ -144,6 +144,7 @@
 }
 .down-s2-item:hover {
   transform: translateY(-0.05rem);
+  font-weight: bold;
 }
 .down-s2-item:hover .down-s2-item-file-msg {
   border-color: var(--theme-color);
@@ -196,6 +197,7 @@
 } */
 .layui-form-select .layui-input {
   background-color: #ffe300;
+  font-weight: bold;
 }
 .layui-form-select dl dd.layui-this {
   color: #222;
