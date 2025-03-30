@@ -776,6 +776,8 @@ html {
 }
 .act-word-top:hover .spans {
   color: #ffdb00;
+}.act-word-top:hover .bot {
+  color: #ffdb00;
 }
 .act-word-top:hover .act-word-bottom {
   color: #ffdb00;
@@ -933,7 +935,7 @@ html {
   font-family: var(--font-medium);
   font-size: var(--font-size-18);
   color: #fff;
-  opacity: 0.64;
+  /*opacity: 0.64;*/
   margin-bottom: 0.2rem;
   cursor: grab;
 }
@@ -942,7 +944,7 @@ html {
   font-family: var(--font-medium);
   font-size: var(--font-size-18);
   color: #fff;
-  opacity: 0.64;
+  /*opacity: 0.64;*/
   margin-bottom: 0.2rem;
 }
 

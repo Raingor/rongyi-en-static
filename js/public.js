@@ -429,7 +429,7 @@ var mySwiper = new Swiper('.swiper_wpx', {
   centeredSlides: true, // 确保选中的幻灯片在中间显示
   spaceBetween: 20, // 幻灯片之间的间隔
   loop: true, // 开启循环播放
-  autoplay: true,
+  autoplay: false,
 
   speed: 3000,
   breakpoints: {
