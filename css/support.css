@@ -181,6 +181,7 @@
   font-size: var(--font-size-18);
   font-family: var(--font-medium);
   color: #222;
+  max-width: 5rem;
 }
 /* .accsssories-s3-tit {
   position: relative;

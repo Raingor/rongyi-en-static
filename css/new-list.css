@@ -65,6 +65,7 @@
 }
 .new-list-s1-content-left{
     flex: 4;
+    min-width: 1000px;
 }
 .new-list-s1-content-left-text5{
     display: flex;
