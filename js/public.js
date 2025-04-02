@@ -287,7 +287,7 @@ try {
       var value = data.value; // 获得被选中的值
       var othis = data.othis; // 获得 select 元素被替换后的 jQuery 对象
 
-      layer.msg(this.innerHTML + ' 的 value: ' + value); // this 为当前选中 <option> 元素对象
+
     });
   });
 } catch (e) {
@@ -328,7 +328,7 @@ if (com_video) {
       if (item.getAttribute('img-data')) {
         com_pop_content.innerHTML = '';
         img_clone.src = item.getAttribute('img-data');
-        console.log(img_clone, 1111);
+
 
         com_pop_content.appendChild(img_clone);
       }
