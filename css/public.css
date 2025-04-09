@@ -437,9 +437,9 @@ header {
   margin-left: 15px;
 }
 @media (max-width: 882px) {
-  .footer-center-ul:nth-child(2) {
+  /* .footer-center-ul:nth-child(2) {
     margin-top: 15px;
-  }
+  } */
   .footer-right {
     display: flex;
     justify-content: left;
@@ -1127,3 +1127,13 @@ header {
   padding-bottom: 0.5rem;
 }
 /* 客服挂件 end */
+/* 修改  */
+
+@media (min-width: 768px) and (max-width: 1170px) {
+  .product-s1-right-list {
+    padding-top: 468px !important;
+  }
+  .product-s1-right-top-bg img {
+    min-height: 428px !important;
+  }
+}

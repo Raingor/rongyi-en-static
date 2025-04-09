@@ -776,7 +776,8 @@ html {
 }
 .act-word-top:hover .spans {
   color: #ffdb00;
-}.act-word-top:hover .bot {
+}
+.act-word-top:hover .bot {
   color: #ffdb00;
 }
 .act-word-top:hover .act-word-bottom {
@@ -1110,6 +1111,10 @@ button {
   font-family: var(--font-medium);
   color: #222;
   margin: 0.25rem 0;
+}
+.Fully-Filling-footer-img img {
+  width: max(0.6rem, 42px);
+  aspect-ratio: 1/1;
 }
 @media screen and (max-width: 768px) {
   .Fully-Filling-footer-content {
