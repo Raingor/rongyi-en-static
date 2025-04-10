@@ -1,7 +1,7 @@
-# 荣毅-en-static
+# 通用项目结构
 
 #### Description
-荣毅-en静态
+包含前端常用css，js文件,项目目录结构，不用重新建立
 
 #### Software Architecture
 Software architecture description
