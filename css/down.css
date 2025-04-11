@@ -55,6 +55,7 @@
   background-color: var(--theme-color);
   cursor: pointer;
   border: none;
+  height: 100%;
 }
 .down-s1-serch-btn img {
   cursor: pointer;
@@ -106,8 +107,9 @@
   font-size: var(--font-size-18);
   color: #333;
   margin-bottom: 0.22rem;
-  margin-right: 2.4rem;
+  /* margin-right: 2.4rem; */
   cursor: pointer;
+  align-self: self-start;
 }
 @media screen and (max-width: 768px) {
   .down-s2-item-file-name {
@@ -142,9 +144,13 @@
 }
 .down-s2-item:hover {
   transform: translateY(-0.05rem);
+  font-weight: bold;
 }
 .down-s2-item:hover .down-s2-item-file-msg {
   border-color: var(--theme-color);
+}
+.down-s2-item:hover .down-s2-item-file-msg-left {
+  color: var(--theme-color);
 }
 
 .down-s2-page {
@@ -191,6 +197,7 @@
 } */
 .layui-form-select .layui-input {
   background-color: #ffe300;
+  font-weight: bold;
 }
 .layui-form-select dl dd.layui-this {
   color: #222;

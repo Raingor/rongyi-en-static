@@ -78,7 +78,7 @@
   font-family: var(--font-bold);
   font-size: var(--font-size-42);
   color: #222;
-  padding-top: 1.2rem;
+  padding-top: 2.2rem;
   padding-bottom: 0.7rem;
   text-align: center;
 }
@@ -121,7 +121,7 @@
   font-family: var(--font-bold);
   font-size: var(--font-size-18);
   color: #222;
-  padding: 0.15rem 0.2rem;
+  padding: 0.25rem 0.5rem;
   background-color: #ffdf00;
   border-radius: 30px;
   width: fit-content;
@@ -181,6 +181,7 @@
   font-size: var(--font-size-18);
   font-family: var(--font-medium);
   color: #222;
+  max-width: 5rem;
 }
 /* .accsssories-s3-tit {
   position: relative;

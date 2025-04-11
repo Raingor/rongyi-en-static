@@ -89,6 +89,7 @@
   font-size: var(--font-size-18);
   font-family: var(--font-medium);
   color: #222;
+  max-width: 5rem;
 }
 .accsssories-s3-content-left-text2 {
   font-size: var(--font-size-18);
@@ -206,7 +207,7 @@
   content: '';
   width: max(0.16rem, min(13px));
   height: max(0.16rem, min(13px));
-  /* background-image: url(../images/end/jian.png); */
+  background-image: url(../images/end/jian.png);
   background-size: cover;
   background-repeat: no-repeat;
   position: relative;

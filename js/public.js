@@ -287,7 +287,7 @@ try {
       var value = data.value; // 获得被选中的值
       var othis = data.othis; // 获得 select 元素被替换后的 jQuery 对象
 
-      layer.msg(this.innerHTML + ' 的 value: ' + value); // this 为当前选中 <option> 元素对象
+
     });
   });
 } catch (e) {
@@ -328,7 +328,7 @@ if (com_video) {
       if (item.getAttribute('img-data')) {
         com_pop_content.innerHTML = '';
         img_clone.src = item.getAttribute('img-data');
-        console.log(img_clone, 1111);
+
 
         com_pop_content.appendChild(img_clone);
       }
@@ -415,7 +415,7 @@ new Swiper('.swiper-index-0', {
   // autoplay: true ,//可选选项，自动滑动
   loop: true, // 开启循环播放
   slidesPerView: 1,
-  spaceBetween: 20, // 幻灯片之间的间隔
+  spaceBetween: 20,// 幻灯片之间的间隔
   pagination: {
     el: '.index-s1 .swiper-pagination',
     clickable: true // 分页器可点击
@@ -429,7 +429,7 @@ var mySwiper = new Swiper('.swiper_wpx', {
   centeredSlides: true, // 确保选中的幻灯片在中间显示
   spaceBetween: 20, // 幻灯片之间的间隔
   loop: true, // 开启循环播放
-  autoplay: true,
+  autoplay: false,
 
   speed: 3000,
   breakpoints: {
@@ -564,13 +564,11 @@ setTimeout(() => {
 // 空白处点击关闭弹窗
 
 window.addEventListener('load', function () {
-  if (document.querySelector('.popupBox')) {
-    document.querySelector('.popupBox').addEventListener('click', function (e) {
-      if (e.target === this) {
-        this.classList.remove('on');
-      }
-    });
-  }
+  document.querySelector('.popupBox').addEventListener('click', function (e) {
+    if (e.target === this) {
+      this.classList.remove('on');
+    }
+  });
 });
 // 空白处点击关闭弹窗-end
 
