@@ -708,3 +708,24 @@
 .Fully-Filling-footer-img img{
   cursor: pointer;
 }
+
+
+/* 2025-4-11修改 */
+
+.product-s1-content-tag-item.active > .product-s1-content-tag-item-title{
+  color: #000000;
+  font-weight: 900;
+}
+.product-s1-right-list-item{
+  border-radius: max(0.2rem, 20px);
+  overflow: hidden;
+}
+
+.product-s1-content-title-right-one{
+  white-space: normal;
+}
+@media screen and (min-width:769px) {
+  .product-s1-content-title-right{
+    width: 63%;
+  }
+}

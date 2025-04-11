@@ -1440,3 +1440,9 @@
 /* .swiper-index-3 {
   overflow: hidden;
 } */
+
+
+/* 2025-4-11 修改 */
+.index-s3-content-text-one{
+  display: block;
+}

@@ -102,3 +102,21 @@
 /* Fully-Filling 产品end */
 
 
+/* 2025-4-11 修改 */
+@media screen and (min-width:769px) {
+  .product-s1-right-list{
+    width: 59.11vw;
+  }
+  .product-s1-right-list-item-text{
+    width: 46.25%;
+    padding-right: 24px;
+  }
+  .product-s1-right-list-item-img{
+    width: 49.42vw;
+    height: 4rem;
+    padding-right: 10px;
+  }
+  .product-s1-right-list-item-text-two p {
+    white-space: normal;
+  }
+}
