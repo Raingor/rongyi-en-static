@@ -86,7 +86,7 @@ header {
   padding: 0rem 0.5rem;
   cursor: pointer;
 }
-.header-center .nav .on {
+.header-center .nav li.on a {
   color: #ffdf00;
 }
 .header-center-content {

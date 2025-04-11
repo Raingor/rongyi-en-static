@@ -131,9 +131,9 @@
   margin-top: 0.44rem;
   cursor: pointer;
   -webkit-text-fill-color: #222; /* 覆盖默认的填充颜色 */
-  -webkit-opacity: 1; /* 确保颜色不会被淡化 */
-  opacity: 1; /* 确保颜色不会被淡化 */
-  cursor:pointer;
+   -webkit-opacity: 1; /* 确保颜色不会被淡化 */
+   opacity: 1; /* 确保颜色不会被淡化 */
+   cursor:pointer;
 }
 @media (max-width: 768px) {
   .index-s1-content {
@@ -283,11 +283,11 @@
   color: #ffdb00;
   margin: 0.17rem 0;
   display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 1;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  word-break: break-all;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 1;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-all;
 }
 .title-text-two {
   font-family: var(--font-regular);
@@ -380,7 +380,9 @@
 }
 .index-s3-content-text-one .sp {
   position: relative;
-  display: inline-block;
+  /* display: inline-block; */
+  display: table;
+
 }
 .index-s3-content-text-one-img {
   position: absolute;
@@ -435,25 +437,13 @@
   align-items: center;
 }
 .index-s3-content-text-four-one {
-   padding: max(0.2rem, 10px) max(0.4rem, 20px);
+  padding: max(0.2rem, 10px) max(0.4rem, 20px);
   background-color: #ffd700;
-  border-radius: 1rem;
+  border-radius: 40px;
   white-space: nowrap;
   cursor: pointer;
   color: #222;
-  /*padding: 0.03rem 0.2rem;*/
 }
-
-.get-more-services {
-  padding: 0.03rem 0.2rem;
-  background-color: #ffd700;
-  border-radius: 1rem;
-  white-space: nowrap;
-  cursor: pointer;
-  color: #222;
-  /*padding: 0.03rem 0.2rem;*/
-}
-
 .uh:hover {
   background-color: #ffd700;
 }
@@ -549,7 +539,7 @@
   height: 50px;
 }
 .yxxc1 .des {
-  padding: 0 5%;
+  padding: 0 5% 2% 5%;
   flex: 1;
 }
 .yxxc1 .fd {
@@ -646,7 +636,7 @@
   border: 1px solid rgb(230 0 67);
 }
 .index-s3-content-text-four {
-  /*margin-bottom: 0.1rem;*/
+  margin-bottom: 0.1rem;
 }
 .index-s3-content-text-four-one {
   display: flex;
@@ -656,17 +646,15 @@
 .index-s3-content-text-four-one-text {
   font-family: var(--font-bold);
   font-size: var(--font-size-18);
-  margin-right: 0.1rem;
+  margin-right: 0.2rem;
   cursor: pointer;
-  display: flex;
-  align-items: center;
 }
 .index-s3-content-text-four-one-image img{
   cursor: pointer;
 }
 .index-s3-content-text-four-one-image img {
-  width: 0.5rem;
-  height:  0.5rem;
+  width: 25px;
+  height: 25px;
 }
 @media (max-width: 768px) {
   .yxxc1 .fd {
@@ -1108,7 +1096,7 @@
   background-color: #f8f8f8;
 }
 .index-s8-img img{
-  cursor: grab;
+cursor: grab;
 }
 .index-s8-swiper {
   overflow: hidden;
@@ -1186,7 +1174,7 @@
 @media (min-width: 768px) {
   .index-s8-content-two-title-line-two-vido-img img {
     width: 590px;
-    height: 332px;
+      height: 332px;
     cursor: pointer;
   }
 }
@@ -1304,7 +1292,7 @@
   padding-top: 0.15rem;
   flex: 60%;
   cursor: pointer;
-
+  
 }
 .index-s10-content-left-text-one {
   font-size: var(--font-size-16);
