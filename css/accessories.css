@@ -81,6 +81,7 @@
   color: #666;
   position: relative;
   cursor: pointer;
+  white-space: nowrap;
 }
 .product-s1-content-tag-item .active {
   color: #000000;
@@ -456,7 +457,7 @@
   font-size: var(--font-size-18);
   font-family: var(--font-bold);
   color: #222;
-  padding: 0.12rem 0.28rem;
+  padding: 0.32rem 0.28rem;
   background-color: #fff;
   border-radius: 23px;
   cursor: pointer;
