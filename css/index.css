@@ -1446,3 +1446,35 @@
 .index-s3-content-text-one{
   display: block;
 }
+
+
+/* 2025-04-16 修改*/
+@media screen and (max-width:1236px) {
+  .index-s4-content{
+    padding-right: 20px;
+    left: 36%;
+  }
+}
+@media screen and (max-width:768px) {
+  .index-s3-content-text-two{
+    display: block;
+  }
+  .index-s3-content-text-two{
+    margin-bottom: 10px;
+  }
+  .index-s4-content{
+    bottom: 10px;
+    top: auto;
+    left: 0px;
+    position: relative;
+    padding-left: 5%;
+    padding-right: 5%;
+    background: #eff5ff;
+  }
+  .index-s4-bgc > img{
+    display: none;
+  }
+}
+.index-s3-content-text-one .sp{
+  display: inline;
+}
