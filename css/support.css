@@ -363,3 +363,47 @@
     transition: 0.6s;
   }
 }
+
+/* 2025-4-11 修改 */
+.accsssories-s3-imges{
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-image: url(../images/other/After-s1-11.png);
+  padding-top: 4%;
+  padding-bottom: 4%;
+}
+.accsssories-s3-content{
+  position: relative;
+  width: 54%;
+  left:30%;
+}
+@media screen and (max-width:1450px) {
+  .accsssories-s3-content{
+    position: relative;
+    width: 70%;
+    left:20%;
+  }
+  .accsssories-s3-content-left{
+    width: 100%;
+  }
+  .accsssories-s3-content-left-text1{
+    max-width: 100%;
+  }
+}
+@media screen and (max-width:1100px) {
+  .accsssories-s3-content{
+    width: 80%;
+    left: 6%;
+  }
+}
+@media screen and (max-width:768px) {
+  .accsssories-s3-imges{
+    display: block;
+    padding: 10px 0px;
+  }
+  .accsssories-s3-content{
+    width: 100%;
+    left: 0px;
+    background: transparent;
+  }
+}
