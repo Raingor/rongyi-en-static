@@ -1475,6 +1475,6 @@
     display: none;
   }
 }
-.index-s3-content-text-one .sp{
-  display: inline;
+.index-s3-content-text-one{
+  overflow: clip;
 }
