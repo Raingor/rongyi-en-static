@@ -1478,3 +1478,14 @@
 .index-s3-content-text-one{
   overflow: clip;
 }
+.index-s3-content-text-one .sp{
+	display: table;
+}
+.bottom-top-content{
+	background: linear-gradient(to bottom, #767676, #292929)
+}
+@media screen and (max-width:767px){
+	.bottom-top-content{
+		background: none;
+	}
+}

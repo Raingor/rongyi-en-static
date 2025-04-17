@@ -120,3 +120,32 @@
     white-space: normal;
   }
 }
+
+/* 2025-4-17 修改 */
+@media screen and (max-width:1200px){
+	.product-s1-content-nav,
+	.product-s1-content-tag-list{
+	}
+	.product-s1-right-list{
+		width: 100%;
+		clear: both;
+		position: relative;
+		top: 80px;
+	}
+	.product-s1-content{
+		flex-direction: column;
+	}
+	.product-s1-left{
+		width: 100%;
+	}
+	.product-s1-page{
+		padding-bottom: 60px;
+		top: 50px;
+		position: relative;
+	}
+}
+@media screen and (max-width:900px){
+	.product-s1-right-list{
+		top: 50px;
+	}
+}
