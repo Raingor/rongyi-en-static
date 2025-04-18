@@ -165,9 +165,7 @@
 
 
 /* 2025-04-18 修改 */
-.product-s1-content-tag-item-title::before{
-	border-radius: 10px;
-}
+
 .banner-nav-content{
 	display: inline-block !important;
 }

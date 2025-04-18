@@ -331,7 +331,7 @@ padding: 0.7rem 0;
 	grid-template-columns: repeat(4, 1fr);
 }
 .custom-service-s4{
-	padding-top: 20px;
+	padding-top: 0.7rem;
 }
 p.index-s6-title-text-three {
     color: #222;
@@ -364,4 +364,22 @@ p.index-s6-title-text-three {
 	text-align: center;
 	box-sizing: border-box;
 }
-
+.why-choose-s5-box-content.royi{
+	grid-template-columns: repeat(3, 1fr);
+}
+@media screen and (max-width:768px){
+	.why-choose-s5-box-content-box:nth-child(2){
+	padding: 0px;
+	margin: 0px;
+	border: 0px;
+	}
+	.why-choose-s5-box-text2{
+		font-size: 16px;
+	}
+	.why-choose-s5-box-content{
+		grid-template-columns: repeat(1, 1fr);
+	}
+  .why-choose-s5-box-content.royi{
+	grid-template-columns: repeat(1, 1fr);
+	}
+}

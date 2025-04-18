@@ -861,7 +861,9 @@
 }
 
 /* 2025-4-18 修改 */
-
+.product-s1-content-tag-item-title::before{
+	border-radius: 10px;
+}
 @media (min-width: 768px) {
     .product-s1-right-bottom-item::after {
         content: '';
