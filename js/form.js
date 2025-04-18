@@ -15,7 +15,7 @@ $(".submitBtn").click(function () {
     }
     params['msg_content'] = $('#bottom_form textarea[name="msg_content"]').val();
     params['url'] = window.location.href
-    $.post('/index/page/feedback',
+    $.post('feedback',
         params, function (res) {
 
             for (let i = 0; i < inputs.length; i++) {
@@ -34,7 +34,6 @@ $(".submitBtn1").click(function () {
     for (let i = 0; i < inputs.length; i++) {
         let input = inputs[i];
         if (input.hasAttribute('required') && $(input).val() === "") {
-            console.log(1111111111,$(input).val())
             alert('This input field is required, please fill in the content!');
             return false;
         }
@@ -44,7 +43,7 @@ $(".submitBtn1").click(function () {
     }
     params['msg_content'] = $('#bottom_form1 textarea[name="msg_content"]').val();
     params['url'] = window.location.href
-    $.post('/index/page/feedback',
+    $.post('feedback',
         params, function (res) {
 
             for (let i = 0; i < inputs.length; i++) {
@@ -52,8 +51,9 @@ $(".submitBtn1").click(function () {
                 $(input).val('');
             }
             $('.popupBox').hide();
-        })
     alert("Your information has been submitted!");
+
+        })
 });
 
 $(".submitBtn2").click(function () {
@@ -72,7 +72,7 @@ $(".submitBtn2").click(function () {
     }
     params['msg_content'] = $('#bottom_form2 textarea[name="msg_content"]').val();
     params['url'] = window.location.href
-    $.post('/index/page/feedback',
+    $.post('feedback',
         params, function (res) {
 
             for (let i = 0; i < inputs.length; i++) {
