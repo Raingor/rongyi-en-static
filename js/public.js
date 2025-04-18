@@ -203,7 +203,7 @@ new Swiper('.index-s8-swiper', {
 const index_s6_thumbs = new Swiper('.index-s6-swiper-thumbs', {
   slidesPerView: 4,
   spaceBetween: 10,
-  speed: 3000,
+  speed: 500,
   normalizeSlideIndex: false,
   breakpoints: {
     768: {
@@ -215,13 +215,17 @@ const index_s6_thumbs = new Swiper('.index-s6-swiper-thumbs', {
 const index_s6_swiper = new Swiper('.index-s6-swiper', {
   slidesPerView: 1,
   spaceBetween: 20,
-  speed: 3000,
+  speed: 500,
   thumbs: {
     swiper: index_s6_thumbs
   },
   navigation: {
     nextEl: '.index-s6-swiper .swiper-button-next',
     prevEl: '.index-s6-swiper .swiper-button-prev'
+  },
+
+  autoplay: {
+    delay:5000
   }
 });
 
