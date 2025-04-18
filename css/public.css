@@ -1130,8 +1130,11 @@ header {
 
 
 /* 2025-4-18 修改 */
-.footer-bottom-three{
+/* .footer-bottom-three{
 	gap: 1.1rem
+} */
+.footer-center-ul li a{
+  color: #fafafa;
 }
 @media screen and (max-width:882px){
 	.footer-center-ul:nth-child(2){
