@@ -132,18 +132,12 @@
 /* 2025-4-17 修改 */
 @media screen and (max-width:1440px){
 	.product-s1-right-list{
-		padding-top: max(6.4rem, 400px)
+		padding-top: max(7rem, 400px)
 	}
 }
 @media screen and (max-width:1200px){
-	.product-s1-content-nav,
-	.product-s1-content-tag-list{
-	}
 	.product-s1-right-list{
-		width: 100%;
-		clear: both;
-		position: relative;
-		top: 80px;
+		padding-top: max(8rem, 400px);
 	}
 	.product-s1-content{
 		flex-direction: column;
@@ -157,12 +151,16 @@
 		position: relative;
 	}
 }
-@media screen and (max-width:900px){
+@media screen and (max-width:999px){
 	.product-s1-right-list{
-		top: 50px;
-	}
+  		padding-top: max(6rem, 400px)
+  }
 }
-
+@media screen and (max-width:768px) {
+  .product-s1-right-list{
+    padding-top: 0px;
+  }
+}
 
 /* 2025-04-18 修改 */
 
