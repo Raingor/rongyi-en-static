@@ -325,3 +325,43 @@ padding: 0.7rem 0;
   }
 }
 /* s7-end */
+
+/* 2025-4-18 修改 */
+.why-choose-s5-box-content{
+	grid-template-columns: repeat(4, 1fr);
+}
+.custom-service-s4{
+	padding-top: 20px;
+}
+p.index-s6-title-text-three {
+    color: #222;
+}
+.why-choose-s5-box-content-img,
+.why-choose-s6-box-content-img{
+	border-radius: 10px;
+}
+.why-choose-s5-box-text2{
+	font-size: 20px;
+	text-align: center;
+	max-width: 1400px;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 20px;
+	padding-left: 2%;
+	padding-right: 2%;
+	box-sizing: border-box;
+}
+.why-choose-s5-box-text{
+	padding-bottom: 20px;
+}
+.royi-filling{
+	max-width: 1400px;
+	padding-left: 2%;
+	padding-right: 2%;
+	margin-left: auto;
+	margin-right: auto;
+	font-size: 24px;
+	text-align: center;
+	box-sizing: border-box;
+}
+

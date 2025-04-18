@@ -1127,3 +1127,14 @@ header {
   padding-bottom: 0.5rem;
 }
 /* 客服挂件 end */
+
+
+/* 2025-4-18 修改 */
+.footer-bottom-three{
+	gap: 1.1rem
+}
+@media screen and (max-width:882px){
+	.footer-center-ul:nth-child(2){
+		margin-top: 0px;
+	}
+}

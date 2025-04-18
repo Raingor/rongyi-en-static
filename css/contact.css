@@ -321,3 +321,8 @@
     background: transparent;
   }
 }
+/* 2025-4-18 */
+.accsssories-s3-content-left-imge{
+ min-width: 50px;
+ max-width: 50px;
+}

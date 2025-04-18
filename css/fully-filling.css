@@ -115,6 +115,14 @@
     width: 49.42vw;
     height: 4rem;
     padding-right: 10px;
+	overflow: hidden;
+  }
+  .product-s1-right-list-item-img img{
+	  transition: 0.5s;
+  }
+  .product-s1-right-list-item-img img:hover{
+	  transform: scale(1.1);
+	  transition: 0.5s;
   }
   .product-s1-right-list-item-text-two p {
     white-space: normal;
@@ -122,6 +130,11 @@
 }
 
 /* 2025-4-17 修改 */
+@media screen and (max-width:1440px){
+	.product-s1-right-list{
+		padding-top: max(6.4rem, 400px)
+	}
+}
 @media screen and (max-width:1200px){
 	.product-s1-content-nav,
 	.product-s1-content-tag-list{
@@ -148,4 +161,16 @@
 	.product-s1-right-list{
 		top: 50px;
 	}
+}
+
+
+/* 2025-04-18 修改 */
+.product-s1-content-tag-item-title::before{
+	border-radius: 10px;
+}
+.banner-nav-content{
+	display: inline-block !important;
+}
+.product-s1-content-nav-icon{
+	display: inline-block !important;
 }

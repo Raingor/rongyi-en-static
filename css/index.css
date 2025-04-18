@@ -1489,3 +1489,23 @@
 		background: none;
 	}
 }
+
+/* 2025-4-18 修改 */
+.index-s10-content-left-text-three{
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.fg{
+	padding-bottom: 0px;
+	margin-bottom: 0.3rem;
+}
+@media (min-width: 768px) {
+    .index-s8-content-two-title-line-two-vido-img img {
+        width: auto;
+        height: auto;
+        cursor: pointer;
+    }
+}
