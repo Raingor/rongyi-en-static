@@ -92,6 +92,7 @@ header {
 .header-center-content {
   height: 100%;
   flex: 1;
+  align-content: center;
 }
 .header-center-content-icon {
   height: 100%;
