@@ -1509,3 +1509,8 @@
         cursor: pointer;
     }
 }
+@media screen and (max-width:999px){
+	.index-s10-content{
+		flex-direction: column;
+	}
+}

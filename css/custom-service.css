@@ -355,13 +355,10 @@ p.index-s6-title-text-three {
 	padding-bottom: 20px;
 }
 .royi-filling{
-	max-width: 1400px;
-	padding-left: 2%;
-	padding-right: 2%;
 	margin-left: auto;
 	margin-right: auto;
 	font-size: 24px;
-	text-align: center;
+	text-align: left;
 	box-sizing: border-box;
 }
 .why-choose-s5-box-content.royi{
@@ -382,4 +379,7 @@ p.index-s6-title-text-three {
   .why-choose-s5-box-content.royi{
 	grid-template-columns: repeat(1, 1fr);
 	}
+}
+.why-choose-s6-box-text.royi{
+  margin-bottom: 0.5rem;
 }

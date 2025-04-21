@@ -148,6 +148,7 @@
 .new-s2-content-item-title-text2{
 	font-size: 22px;
 	min-height: 60px;
+  font-weight: bold;
 }
 .new-s2-content-item-img{
 	background: #fff;
