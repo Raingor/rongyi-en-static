@@ -876,3 +876,8 @@
         transition: 0.6s;
    }
 }
+
+.nav-item{
+    display: inline-block !important; 
+   }
+
