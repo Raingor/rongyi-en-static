@@ -1160,3 +1160,38 @@ header {
   left: 0px;
   top: 0px;
 }
+@media screen and (max-width:768px) {
+  .footer-bottom-three{
+    display: block;
+  }
+  
+.footer-bottom-three {
+  width: 100%;
+  display: block;
+}
+.footer-center-content{
+  flex-wrap: wrap;
+}
+.footer-title{
+  font-size: 24px;
+  color: #ffcb2f;
+}
+.footer-center-ul{
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.footer-center-ul li{
+  width: 48%;
+}
+.footer-center-ul li:nth-child(1){
+  width: 100%;
+}
+}
+@media screen and (max-width:450px) {
+  .footer-center-ul li{
+    width: 100%;
+  }
+}
