@@ -627,7 +627,7 @@ document.addEventListener(
 const form_items = document.querySelectorAll('.leave-word .li_box');
 if (form_items.length) {
   form_items.forEach((item, index) => {
-    item.querySelector('input').addEventListener('change', function (e) {
+    item.querySelector('input,textarea').addEventListener('change', function (e) {
       if (this.value) {
         item.querySelector('.li_box-text').style.display = 'none';
       } else {
