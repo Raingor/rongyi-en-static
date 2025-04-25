@@ -624,14 +624,66 @@ document.addEventListener(
   { passive: false }
 );
 
+// const form_items = document.querySelectorAll('.leave-word .li_box');
+// if (form_items.length) {
+//   form_items.forEach((item, index) => {
+//     item.querySelector('input').addEventListener('change', function (e) {
+//       if (this.value) {
+//         item.querySelector('.li_box-text').style.display = 'none';
+//       } else {
+//         item.querySelector('.li_box-text').style.display = 'block';
+//       }
+//     });
+//   });
+// }
+
+// const form_items = document.querySelectorAll('.leave-word .li_box');
+// if (form_items.length) {
+//   form_items.forEach((item, index) => {
+//     // 获取所有的 input 和 textarea
+//     const inputs = item.querySelectorAll('input, textarea');
+    
+//     // 为每一个输入元素绑定事件
+//     inputs.forEach(input => {
+//       input.addEventListener('input', function (e) {
+//         const textElement = item.querySelector('.li_box-text');
+//         console.log(textElement,'sss');
+        
+//         if (this.value.trim()) { // 使用 trim() 去掉首尾空格
+//           textElement.style.display = 'none';
+//         } else {
+//           textElement.style.display = 'block';
+//         }
+//       });
+//     });
+//   });
+// }
+
+
 const form_items = document.querySelectorAll('.leave-word .li_box');
 if (form_items.length) {
-  form_items.forEach((item, index) => {
-    item.querySelector('input,textarea').addEventListener('change', function (e) {
-      if (this.value) {
-        item.querySelector('.li_box-text').style.display = 'none';
-      } else {
-        item.querySelector('.li_box-text').style.display = 'block';
+  form_items.forEach((item) => {
+    const formField = item.querySelector('input, textarea');
+    const hintText = item.querySelector('.li_box-text');
+    if (!formField || !hintText) return;
+
+    // 初始状态：根据已有内容隐藏/显示提示
+    hintText.style.display = formField.value.trim() ? 'none' : 'block';
+
+    // 点击输入框时：立即隐藏提示
+    formField.addEventListener('focus', () => {
+      hintText.style.display = 'none';
+    });
+
+    // 输入内容时：实时检测并控制提示
+    formField.addEventListener('input', () => {
+      hintText.style.display = formField.value.trim() ? 'none' : 'block';
+    });
+
+    // 离开输入框时：若内容为空则重新显示提示
+    formField.addEventListener('blur', () => {
+      if (!formField.value.trim()) {
+        hintText.style.display = 'block';
       }
     });
   });

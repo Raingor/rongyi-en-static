@@ -399,7 +399,12 @@
 @media screen and (max-width:768px) {
   .accsssories-s3-imges{
     display: block;
-    padding: 10px 0px;
+    padding: 10px;
+  }
+  .accsssories-s3-imges img {
+    /*! height: 300px; */
+    height: auto;
+    object-fit: cover;
   }
   .accsssories-s3-content{
     width: 100%;
@@ -415,4 +420,8 @@
   z-index: 1;
   background: transparent;
   padding: 0.3rem;
+}
+
+.accsssories-s2-img1-2-text-p{
+  white-space: normal;
 }

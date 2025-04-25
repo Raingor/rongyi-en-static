@@ -474,3 +474,28 @@ template {
 [hidden] {
   display: none;
 }
+
+
+
+/* 2025-4-23 */
+.index-s8-content-two-title-line-two-vido-img,
+.custom-service-s3-img,
+.why-choose-s1-img{
+  padding-top: 10px !important;
+  position: relative !important;
+  padding-bottom:40% !important;
+  margin-bottom: 40px;
+}
+.index-s8-content-two-title-line-two-vido-img > iframe,
+.custom-service-s3-img > iframe,
+.why-choose-s1-img > iframe{
+  position: absolute !important;
+  width: 100% !important;
+  height: 100% !important;
+  left: 0px;
+  top: 0px;
+  bottom: 0px;
+}
+.custom-service-s3{
+  padding-top: 30px !important;
+}

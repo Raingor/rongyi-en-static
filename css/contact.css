@@ -337,3 +337,16 @@
 .li_box.tea .li_box-text{
   top: 14%
 }
+
+.contact-s2-img{
+  position: relative;
+  height: 0px;
+  padding-bottom: 66%;
+}
+.contact-s2-img >iframe{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
