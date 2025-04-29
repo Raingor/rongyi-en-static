@@ -144,3 +144,21 @@
         margin-left: 0;
     }
 }
+@media screen and (max-width:999px) {
+    .author-mid{
+        width: 100%;
+    }
+}
+@media screen and (max-width: 768px) {
+    .author-img{
+        margin: 0 auto;
+    }
+    .author-mid,.author-img-nr,.author-left,.author-right{
+        flex-wrap: wrap;
+        width: 100%;
+        text-align: center;
+    }
+    .new-list-s1-content-left{
+        width: 100%;
+    }
+}
