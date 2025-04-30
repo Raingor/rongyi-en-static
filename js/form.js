@@ -15,6 +15,7 @@ $(".submitBtn").click(function () {
     }
     params['msg_content'] = $('#bottom_form textarea[name="msg_content"]').val();
     params['url'] = window.location.href
+
     $.post('/feedback',
         params, function (res) {
 
