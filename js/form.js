@@ -15,7 +15,7 @@ $(".submitBtn").click(function () {
     }
     params['msg_content'] = $('#bottom_form textarea[name="msg_content"]').val();
     params['url'] = window.location.href
-    $.post('feedback',
+    $.post('/feedback',
         params, function (res) {
 
             for (let i = 0; i < inputs.length; i++) {
@@ -43,7 +43,7 @@ $(".submitBtn1").click(function () {
     }
     params['msg_content'] = $('#bottom_form1 textarea[name="msg_content"]').val();
     params['url'] = window.location.href
-    $.post('feedback',
+    $.post('/feedback',
         params, function (res) {
 
             for (let i = 0; i < inputs.length; i++) {
@@ -72,7 +72,7 @@ $(".submitBtn2").click(function () {
     }
     params['msg_content'] = $('#bottom_form2 textarea[name="msg_content"]').val();
     params['url'] = window.location.href
-    $.post('feedback',
+    $.post('/feedback',
         params, function (res) {
 
             for (let i = 0; i < inputs.length; i++) {
@@ -100,7 +100,7 @@ $(".submitBtn3").click(function () {
     }
     params['msg_content'] = $('#bottom_form3 textarea[name="msg_content"]').val();
     params['url'] = window.location.href
-    $.post('/index/page/feedback',
+    $.post('/feedback',
         params, function (res) {
 
             for (let i = 0; i < inputs.length; i++) {
