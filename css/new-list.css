@@ -218,7 +218,7 @@
 
 			background: #fff;
 			padding: 10%;
-			margin-bottom: 0px;
+			margin-bottom: 20px;
 		}
 		#toc > a{
 				display: block;
@@ -512,3 +512,39 @@
 			}
 /* new-list end */
 
+@media screen and (max-width:999px) {
+	.author-mid{
+		width: 100%;
+	}
+	
+}
+@media screen and (max-width:768px) {
+	.new-list-s1-content-left{
+		width: 100%;
+	}
+	.author-mid{
+		flex-wrap: wrap;
+	}
+	.author-img{
+		width: 74px;
+		height: 74px;
+		margin: 0px;
+		text-align: center;
+	}
+	.author-img-nr{
+		width: 100%;
+		text-align: center;
+	}
+	.author-left,.author-right{
+		width: 100%;
+		flex-wrap: wrap;
+		justify-content: center;
+		text-align: center;
+	}
+}
+#newxcontact a{
+	word-break: break-all;
+}
+#toc > a{
+	font-size: var(--font-size-p);
+}

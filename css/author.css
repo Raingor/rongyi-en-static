@@ -54,6 +54,8 @@
 
 			.aut-mid-right {
 				width: 51%;
+				border-radius: 10px;
+				overflow: hidden;
 			}
 
 			.aut-mid-top {
@@ -80,7 +82,8 @@
 				color: #222222;
 
 				a:hover {
-					background: #ffe300;
+					/* background: #ffe300; */
+					color: #ffe300;
 				}
 			}
 
@@ -250,3 +253,10 @@
 				width: 100%;
 			}	
 			}
+.new-list-s1{
+	background: #fafafa;
+}
+.new-s2-content-item.swiper-slide{
+	border-radius: 10px !important;
+	overflow: hidden !important;
+}

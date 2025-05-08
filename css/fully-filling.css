@@ -175,12 +175,12 @@
   .product-s1-right-list-item-text-two p {
       white-space: wrap;
   }
-  @media screen and (max-width: 768px) {
-    .product-s1-right-list-item-text {
-        width: 100%;
-    }
-    .product-s1-right-list-item-img{
-      width: 100%;
-    }
 }
+@media screen and (max-width: 768px) {
+  .product-s1-right-list-item-text {
+      width: 100%;
+  }
+  .product-s1-right-list-item-img{
+    width: 12rem;
+  }
 }
