@@ -13,7 +13,7 @@ $(".submitBtn").click(function () {
         params['area_code'] = $('#bottom_form .footer-form-phone-select').text();
         params[$(input).attr('name')] = $(input).val();
     }
-    params['msg_content'] = $('#bottom_form textarea[name="msg_content"]').val();
+    // params['msg_content'] = $('#bottom_form textarea[name="msg_content"]').val();
     params['url'] = window.location.href
 
     $.post('/feedback',
@@ -100,6 +100,34 @@ $(".submitBtn3").click(function () {
         params[$(input).attr('name')] = $(input).val();
     }
     params['msg_content'] = $('#bottom_form3 textarea[name="msg_content"]').val();
+    params['url'] = window.location.href
+    $.post('/feedback',
+        params, function (res) {
+
+            for (let i = 0; i < inputs.length; i++) {
+                let input = inputs[i];
+                $(input).val('');
+            }
+            $('.popupBox').hide();
+        })
+    alert("Your information has been submitted!");
+});
+
+$(".submitBtn4").click(function () {
+
+    let params = {};
+    let inputs = $("#bottom_form4 input");
+    for (let i = 0; i < inputs.length; i++) {
+        let input = inputs[i];
+        if (input.hasAttribute('required') && $(input).val() === "") {
+            alert('This input field is required, please fill in the content!');
+            return false;
+        }
+
+        params['area_code'] = $('#bottom_form4 .footer-form-phone-select').text();
+        params[$(input).attr('name')] = $(input).val();
+    }
+    params['msg_content'] = $('#bottom_form4 textarea[name="msg_content"]').val();
     params['url'] = window.location.href
     $.post('/feedback',
         params, function (res) {
