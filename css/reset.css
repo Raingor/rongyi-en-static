@@ -499,30 +499,3 @@ template {
 .custom-service-s3{
   padding-top: 30px !important;
 }
-
-.new-s2-content-item.swiper-slide{
-  border-radius: 10px;
-  overflow: hidden;
-}
-.swiper-slide{
-  border-radius: 10px !important;
-  overflow: hidden;
-}
-.index-s6-title-img-shang,
-.index-s5-content-one-imge{
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-.product-list-s3-table{
-  p{
-    color: #333;
-    font-size: 14px;
-  }
-}
-.product-list-s3-table {
-  span{
-    color: #333;
-    font-size: 14px;
-  }
-}
