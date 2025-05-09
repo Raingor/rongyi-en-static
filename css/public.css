@@ -1261,4 +1261,15 @@ header {
 .li_box.tea .li_box-text{
   top: 14%
 }
+.header-center .nav li .nav-a.on  {
+  position: relative;
 
+}
+.header-center .nav li .nav-a.on::before{
+  content: "";
+  width: 100%;
+  height: 2px;
+  background: #ffdb00;
+  position: absolute;
+  bottom: 0px;
+}

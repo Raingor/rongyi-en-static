@@ -57,7 +57,7 @@
 			}
 
 			.aut-mid-top {
-				margin-top: 85px;
+				margin-top: 20px;
 				display: flex;
 				align-items: center;
 				justify-content: space-between;
@@ -80,7 +80,7 @@
 				color: #222222;
 
 				a:hover {
-					background: #ffe300;
+					color: #ffe300;
 				}
 			}
 
@@ -250,3 +250,6 @@
 				width: 100%;
 			}	
 			}
+
+
+			

@@ -881,3 +881,19 @@
     display: inline-block !important; 
    }
 
+
+@media screen and (max-width: 1200px) {
+    .product-s1-right-top-bg{
+        width: 100%;
+    }
+    .product-s1-right{
+        flex: 1;
+        width: 100%;
+    }
+    .product-s1-right-top-text{
+        right: 0.5rem;
+    }
+    .product-s1-right-list{
+        width: 100%;
+    }
+}

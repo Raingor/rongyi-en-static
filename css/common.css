@@ -1183,3 +1183,25 @@ select:focus {
 }
 
 /* 苹果手机表单问题-end */
+
+
+.new-list-sl.crumber{
+	background: #fafafa;
+	padding-top: 120px;
+}
+@media screen and (max-width:768px) {
+  .new-list-sl.crumber{
+    padding-top: 80px;
+  }
+}
+.swiper-slide{
+  a{
+    display: block;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+}
+img{
+  border-radius: 10px;
+  overflow: hidden;
+}

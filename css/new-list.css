@@ -218,12 +218,12 @@
 
 			background: #fff;
 			padding: 10%;
-			margin-bottom: 0px;
+			margin-bottom: 20px;
 		}
 		#toc > a{
 				display: block;
-				font-size: 18px;
-				line-height: 24px;
+				font-size: var(--font-size-18);
+				line-height: 22px;
 				color: #666666;
 				margin-bottom: 26px;
 		}
@@ -239,7 +239,6 @@
 		}
 		@media screen and (max-width:999px) {
 			#toc > a{
-				font-size: 16px;
 				margin-bottom: 14px;
 			}
 			.new-maodian-title{
@@ -273,6 +272,7 @@
 					justify-content: center;
 					height: auto;
 					background-color: #e6e6e6;
+					
 				}
 			}
 
@@ -511,4 +511,37 @@
 			}	
 			}
 /* new-list end */
+
+
+/* 2025/5/9 */
+
+@media screen and (max-width:1080px) {
+	.author-mid{
+		width: 100%;
+	}
+}
+@media screen and (max-width:768px) {
+	.new-list-s1-content-left{
+		width: 100%;
+	}
+	.author-mid,.author-left{
+		flex-wrap: wrap;
+		width: 100%;
+		text-align: center;
+	}
+	.author-img-nr,.author-right{
+		width: 100%;
+		margin-left: auto;
+		margin-right: auto;
+	}
+	.author-img{
+		margin: auto;
+	}
+}
+.new-list-s1-content-left {
+	a{
+		word-break: break-all;
+	}
+	
+}
 

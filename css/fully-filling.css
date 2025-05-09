@@ -184,3 +184,24 @@
     }
 }
 }
+@media screen and (max-width:1200px) {
+  .product-s1-right-list{
+    width: 100%;
+    padding-top: max(8.6rem, 400px);
+  }
+  .product-s1-page{
+    top: 20px;
+  }
+}
+@media screen and (max-width:768px) {
+  .product-s1-right-list{
+    padding-top: 20px;
+  }
+  .product-s1-right-list-item-img{
+    width: 10rem;
+  }
+  .product-s1-page{
+    top: 0px;
+    padding-bottom: 38px;
+  }
+}
