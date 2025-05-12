@@ -1278,4 +1278,9 @@ header {
   width: 30px;
   min-height: 30px;
   height: 30px;
+  padding: 0px;
+  img{
+    width: 16px !important;
+    height: 16px !important;
+  }
 }

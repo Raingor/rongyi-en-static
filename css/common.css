@@ -1205,3 +1205,7 @@ img{
   border-radius: 10px;
   overflow: hidden;
 }
+.product-list-s3-table{
+  font-size: 20px !important;
+  color: #222 !important;
+}
