@@ -664,7 +664,8 @@ header {
 }
 /* 头部询盘弹窗 */
 .popupBox.on {
-  display: block;
+  /*todo 产品列表多次点击出现*/
+  display: block !important;
 }
 .popupBox .formBox {
   position: relative;
