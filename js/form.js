@@ -103,78 +103,95 @@ $(".submitBtn1").click(function () {
     return false; // 阻止默认行为
 });
 
-/*$(".submitBtn2").click(function () {
+// $(".submitBtn2").click(function () {
+//     let params = {};
+//     let inputs = $("#bottom_form2 input");
+//     for (let i = 0; i < inputs.length; i++) {
+//         let input = inputs[i];
+//         if (input.hasAttribute('required') && $(input).val() === "") {
+//             alert('This input field is required, please fill in the content!');
+//             return false;
+//         }
+//
+//         params['area_code'] = $('#bottom_form2 .footer-form-phone-select').text();
+//         params[$(input).attr('name')] = $(input).val();
+//     }
+//     params['msg_content'] = $('#bottom_form2 textarea[name="msg_content"]').val();
+//     params['url'] = window.location.href
+//     $.post('/feedback',
+//         params, function (res) {
+//             for (let i = 0; i < inputs.length; i++) {
+//                 let input = inputs[i];
+//                 $(input).val('');
+//             }
+//             $('.popupBox').hide();
+//         })
+//     alert("Your information has been submitted!");
+// });
+
+$(".submitBtn2").click(function (event) {
+    event.preventDefault(); // 阻止默认提交
+
+    const $btn = $(this);
+    if ($btn.prop("disabled")) return;
+
+    const $form = $("#bottom_form"); // 确保 ID 一致
+    if (!$form.length) {
+        alert("Form not found!");
+        return;
+    }
+
+    const requiredFields = $form.find("input[required], textarea[required]");
+    let isValid = true;
     let params = {};
-    let inputs = $("#bottom_form2 input");
-    for (let i = 0; i < inputs.length; i++) {
-        let input = inputs[i];
-        if (input.hasAttribute('required') && $(input).val() === "") {
-            alert('This input field is required, please fill in the content!');
-            return false;
+
+    // 校验必填项
+    requiredFields.each(function () {
+        const val = $(this).val();
+        if (!val || val.trim() === "") {
+            alert("Please fill in all required fields!");
+            $(this).focus();
+            isValid = false;
+            return false; // break
         }
+    });
+    if (!isValid) return;
 
-        params['area_code'] = $('#bottom_form2 .footer-form-phone-select').text();
-        params[$(input).attr('name')] = $(input).val();
-    }
-    params['msg_content'] = $('#bottom_form2 textarea[name="msg_content"]').val();
-    params['url'] = window.location.href
-    $.post('/feedback',
-        params, function (res) {
-            for (let i = 0; i < inputs.length; i++) {
-                let input = inputs[i];
-                $(input).val('');
-            }
-            $('.popupBox').hide();
-        })
-    alert("Your information has been submitted!");
-});*/
-
-$(".submitBtn2").click(function () {
-    let $btn = $(this);
-
-    // 如果按钮已经被禁用，阻止重复点击
-    if ($btn.prop("disabled")) {
-        return false;
-    }
-
-    let params = {};
-    let inputs = $("#bottom_form2 input");
-
-    // 简单验证
-    for (let i = 0; i < inputs.length; i++) {
-        let input = inputs[i];
-        if (input.hasAttribute('required') && $(input).val() === "") {
-            alert('This input field is required, please fill in the content!');
-            return false;
+    // 收集输入框
+    $form.find("input").each(function () {
+        const name = $(this).attr("name");
+        const val = $(this).val();
+        if (name && typeof val === "string") {
+            params[name] = val.trim();
         }
+    });
 
-        params['area_code'] = $('#bottom_form2 .footer-form-phone-select').text();
-        params[$(input).attr('name')] = $(input).val();
-    }
+    // 收集 textarea
+    const msg = $form.find("textarea[name='msg_content']").val();
+    params["msg_content"] = typeof msg === "string" ? msg.trim() : "";
 
-    params['msg_content'] = $('#bottom_form2 textarea[name="msg_content"]').val();
-    params['url'] = window.location.href;
+    // 可选字段
+    const areaCode = $form.find(".footer-form-phone-select").text();
+    params["area_code"] = areaCode || "";
+    params["url"] = window.location.href;
 
-    // 禁用按钮，防止重复提交
+    // 禁用按钮防止重复点击
     $btn.prop("disabled", true).text("Submitting...");
 
-    $.post('/feedback', params, function (res) {
-        // 清空输入框
-        for (let i = 0; i < inputs.length; i++) {
-            $(inputs[i]).val('');
-        }
-        $('#bottom_form2 textarea[name="msg_content"]').val('');
+    $.post("/feedback", params, function (res) {
+        $form.find("input, textarea").val("");
         $('.popupBox').hide();
         alert("Your information has been submitted!");
+        location.reload();
     }).fail(function () {
         alert("Submission failed, please try again.");
     }).always(function () {
-        // 提交完成后恢复按钮
         $btn.prop("disabled", false).text("Submit Now");
     });
-
-    return false;
 });
+
+
+
 
 
 $(".submitBtn3").click(function () {
