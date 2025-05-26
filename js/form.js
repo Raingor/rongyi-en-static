@@ -5,7 +5,7 @@ $(".submitBtn").click(function () {
     for (let i = 0; i < inputs.length; i++) {
         let input = inputs[i];
         if (input.hasAttribute('required') && $(input).val() === "") {
-            console.log(1111111111,$(input).val())
+            //console.log(1111111111,$(input).val())
             alert('This input field is required, please fill in the content!');
             return false;
         }
@@ -93,6 +93,7 @@ $(".submitBtn1").click(function () {
         $('#bottom_form1 textarea[name="msg_content"]').val('');
         $('.popupBox').hide();
         alert("Your information has been submitted!");
+        location.href="/thanks.html";
     }).fail(function () {
         alert("Submission failed, please try again.");
     }).always(function () {
@@ -182,7 +183,7 @@ $(".submitBtn2").click(function (event) {
         $form.find("input, textarea").val("");
         $('.popupBox').hide();
         alert("Your information has been submitted!");
-        location.reload();
+        location.href="/thanks.html";
     }).fail(function () {
         alert("Submission failed, please try again.");
     }).always(function () {
