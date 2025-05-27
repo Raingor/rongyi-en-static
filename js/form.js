@@ -56,6 +56,13 @@ $(".submitBtn").click(function () {
 //
 //         })
 // });
+
+// 添加邮箱验证函数
+function isValidEmail(email) {
+    const emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/;
+    return emailRegex.test(email);
+}
+
 $(".submitBtn1").click(function () {
     let $btn = $(this);
 
@@ -75,11 +82,28 @@ $(".submitBtn1").click(function () {
             return false;
         }
 
+        // 邮箱格式验证
+        if ($(input).attr('name') === 'user_email') {
+            const emailValue = $(input).val();
+            if (!isValidEmail(emailValue)) {
+                alert('Please enter a valid email address!');
+                $(input).focus();
+                return false;
+            }
+        }
+
         params['area_code'] = $('#bottom_form1 .footer-form-phone-select').text();
         params[$(input).attr('name')] = $(input).val();
     }
 
-    params['msg_content'] = $('#bottom_form1 textarea[name="msg_content"]').val();
+    // 验证msg_content必填
+    let msgContent = $('#bottom_form1 textarea[name="msg_content"]').val();
+    if (!msgContent || msgContent.trim() === '') {
+        alert('Message field is required, please fill in the content!');
+        return false;
+    }
+
+    params['msg_content'] = msgContent;
     params['url'] = window.location.href;
 
     // 禁用按钮并提示提交中
@@ -92,7 +116,6 @@ $(".submitBtn1").click(function () {
         }
         $('#bottom_form1 textarea[name="msg_content"]').val('');
         $('.popupBox').hide();
-        alert("Your information has been submitted!");
         location.href="/thanks.html";
     }).fail(function () {
         alert("Submission failed, please try again.");
@@ -158,6 +181,17 @@ $(".submitBtn2").click(function (event) {
     });
     if (!isValid) return;
 
+    // 验证邮箱格式
+    const $emailInput = $form.find("input[name='user_email']");
+    if ($emailInput.length) {
+        const emailValue = $emailInput.val().trim();
+        if (!isValidEmail(emailValue)) {
+            alert('Please enter a valid email address!');
+            $emailInput.focus();
+            return false;
+        }
+    }
+
     // 收集输入框
     $form.find("input").each(function () {
         const name = $(this).attr("name");
@@ -182,7 +216,6 @@ $(".submitBtn2").click(function (event) {
     $.post("/feedback", params, function (res) {
         $form.find("input, textarea").val("");
         $('.popupBox').hide();
-        alert("Your information has been submitted!");
         location.href="/thanks.html";
     }).fail(function () {
         alert("Submission failed, please try again.");
